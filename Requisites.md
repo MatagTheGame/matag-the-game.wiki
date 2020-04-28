@@ -1,7 +1,9 @@
 In order to contribute to these repositories you need the following:
 
- - [Java JDK 1.11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
+ - [Java JDK 1.11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or higher
  - An IDE: I really like [IntelliJ](https://www.jetbrains.com/idea/download/#section=mac) (Community edition is free)
+ - [NodeJs 12.12.0](https://nodejs.org/en/) or higher
+ - [Yarn](https://yarnpkg.com/)
  - [Maven](https://maven.apache.org/download.cgi)
 
 Then create the file ~/.m2/settings.xml
