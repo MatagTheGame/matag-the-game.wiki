@@ -23,6 +23,8 @@ Then create the file ~/.m2/settings.xml
 Don't worry, it's a readonly token that allow to download packages. You can use it.
 (Alternatively you can create your own token... but why waste time?)
 
+If you are new to maven read: New To Maven
+
 
 ***
 
