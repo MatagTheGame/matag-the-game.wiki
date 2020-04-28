@@ -1,0 +1,26 @@
+In order to contribute to these repositories you need the following:
+
+ - [Java JDK 1.11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
+ - [Maven](https://maven.apache.org/download.cgi)
+
+Then create the file ~/.m2/settings.xml
+
+    <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                          http://maven.apache.org/xsd/settings-1.0.0.xsd">
+    
+      <servers>
+        <server>
+          <id>github</id>
+          <username>antonioalonzi</username>
+          <password>e5426598ff9ea90a3b77a4968e83e462424eb305</password>
+        </server>
+      </servers>
+    </settings>
+
+Don't worry, it's a readonly token that allow to download packages. You can use it.
+(Alternatively you can create your own token... but why waste time?)
+
+
+Read the specific README of the project you are going to contribute.
