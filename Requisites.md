@@ -17,12 +17,12 @@ Then create the file ~/.m2/settings.xml
         <server>
           <id>github-matag-cards</id>
           <username>antonioalonzi</username>
-          <password>e5426598ff9ea90a3b77a4968e83e462424eb305</password>
+          <password>a3765ce1f8b59300e0c665ab00ec5c8fa0ff4d03</password>
         </server>
         <server>
           <id>github-matag-admin-entities</id>
           <username>antonioalonzi</username>
-          <password>e5426598ff9ea90a3b77a4968e83e462424eb305</password>
+          <password>a3765ce1f8b59300e0c665ab00ec5c8fa0ff4d03</password>
         </server>
       </servers>
     </settings>
