@@ -15,7 +15,12 @@ Then create the file ~/.m2/settings.xml
     
       <servers>
         <server>
-          <id>github</id>
+          <id>github-matag-cards</id>
+          <username>antonioalonzi</username>
+          <password>e5426598ff9ea90a3b77a4968e83e462424eb305</password>
+        </server>
+        <server>
+          <id>github-matag-admin-entities</id>
           <username>antonioalonzi</username>
           <password>e5426598ff9ea90a3b77a4968e83e462424eb305</password>
         </server>
