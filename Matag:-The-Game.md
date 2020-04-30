@@ -1,7 +1,7 @@
 Early Access version of an MTG-like game implementation.
 Please note that we are not affiliated in any way with the MTG creators, nor we claim any copyright over their game or art assets.
 
-Try it out: https://matag-admin.herokuapp.com/
+Try it out: https://matag-game.herokuapp.com/ui/game
 
 In case you are the only one online, you can play against yourself by opening two browser sessions (windows/tabs) with the address above.
 
@@ -12,20 +12,9 @@ For any questions or comments, please contact antonioalonzi85@gmail.com.
 ![image2](https://user-images.githubusercontent.com/4548606/80744555-bdea1f00-8b16-11ea-9cca-a38c247f0c6e.png)
 
 
-## Try it now!
+## Architecture
 
-https://matag-game.herokuapp.com/ui/game
-
-In case you are the only one online, you can play against yourself by opening two browser sessions (windows/tabs) with the address above.
-
-
-## Building
-
-The application is divided in modules:
-- [admin](admin/README.md): responsible for user and decks management (not implemented yet).
-- [admin-entities](admin-entities/README.md): entities exposed by admin over REST.
-- [cards](cards/README.md): shared library for cards.
-- [game](README.md): responsible for playing matches.
+See [Architecture|https://github.com/MatagTheGame/matag-the-game/wiki/Architecture]
 
 
 ## Contributing
