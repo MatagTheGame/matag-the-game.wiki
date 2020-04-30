@@ -37,3 +37,9 @@ Don't worry, it's a readonly token that allow to download packages. You can use 
 
 
 Read the specific README of the project you are going to contribute.
+
+
+
+***
+
+Architecture.
