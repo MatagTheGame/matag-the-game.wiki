@@ -1,1 +1,1 @@
-Matag: The Game.   Copyright © 2019, 2020 Antonio Alonzi and contributors
+Matag: The Game.   Copyright © 2019, 2020 Antonio Alonzi and [contributors](https://github.com/MatagTheGame/matag/graphs/contributors).
