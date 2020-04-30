@@ -42,4 +42,4 @@ Read the specific README of the project you are going to contribute.
 
 ***
 
-See [Architecture](https://github.com/MatagTheGame/matag-the-game/wiki/Architecture).
+To get started please have a quick read to our [architecture guide](https://github.com/MatagTheGame/matag-the-game/wiki/Architecture).
