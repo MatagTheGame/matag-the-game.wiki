@@ -11,7 +11,7 @@ The name "Matag" comes from the combination of the initials of both its inspirat
 
 For any questions or comments, please contact antonioalonzi85@gmail.com.
 
-![Snapshot](README_SNAPSHOT.png)
+![image2](https://user-images.githubusercontent.com/4548606/80744555-bdea1f00-8b16-11ea-9cca-a38c247f0c6e.png)
 
 
 ## Try it now!
