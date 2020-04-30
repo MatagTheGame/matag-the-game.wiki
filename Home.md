@@ -21,10 +21,16 @@ See [Architecture|https://github.com/MatagTheGame/matag-the-game/wiki/Architectu
 
 ## Contributing
 
+Contributes are very very welcome.
+
+You can either find a story from the backlog or raise a PR to propose a new feature you would like to add.
+
 ### Backlog
 
-The backlog is managed in Kanban style at:
- - https://github.com/MatagTheGame/matag/projects/1
+The backlog is managed in Kanban style at project level:
+ - [Matag: Cards Backlog](https://github.com/MatagTheGame/matag-cards/projects/1)
+ - [Matag: Admin Backlog](https://github.com/MatagTheGame/matag-admin/projects/1)
+ - [Matag: The Game Backlog](https://github.com/MatagTheGame/matag-the-game/projects/1)
 
 Stories labelled `with guidelines` are very well described and easy to be picked up for people who want to start
 contributing and learning the project.
