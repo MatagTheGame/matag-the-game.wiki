@@ -32,8 +32,6 @@ The backlog is managed in Kanban style at project level:
  - [Matag: Admin Backlog](https://github.com/MatagTheGame/matag-admin/projects/1)
  - [Matag: The Game Backlog](https://github.com/MatagTheGame/matag-the-game/projects/1)
 
-Stories labelled `with guidelines` are very well described and easy to be picked up for people who want to start
-contributing and learning the project.
 
 
 
