@@ -1,5 +1,3 @@
-# Matag
-
 Early Access version of an MTG-like game implementation.
 Please note that we are not affiliated in any way with the MTG creators, nor we claim any copyright over their game or art assets.
 
