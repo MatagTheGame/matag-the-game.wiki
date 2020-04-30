@@ -41,21 +41,6 @@ Stories labelled `with guidelines` are very well described and easy to be picked
 contributing and learning the project.
 
 
-### CI/CD
-
-
-#### Continuous Integration with Github Actions
-
-![Java CI with Maven](https://github.com/MatagTheGame/matag/workflows/Java%20CI%20with%20Maven/badge.svg)
- - https://github.com/MatagTheGame/matag/actions
-
-
-#### Continuous Deployment on Heroku
-
-Applications are continuously deployed on heroku:
- - Admin: https://dashboard.heroku.com/apps/matag-admin
- - Game: https://dashboard.heroku.com/apps/matag-game
-
 
 ## License
 
