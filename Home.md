@@ -21,7 +21,7 @@ See [Architecture|https://github.com/MatagTheGame/matag-the-game/wiki/Architectu
 
 ## Contributing
 
-Contributes are very very welcome.
+Contributions are very very welcome.
 
 You can either find a story from the backlog or raise a PR to propose a new feature you would like to add.
 
