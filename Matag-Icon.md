@@ -1,1 +1,0 @@
-Matag icon build from the 5 magic symbols/colors.
