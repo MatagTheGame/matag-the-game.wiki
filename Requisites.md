@@ -1,6 +1,6 @@
 In order to contribute to these repositories you need the following:
 
- - [Java JDK 1.14](https://jdk.java.net/14/) or higher
+ - [Java JDK 1.25](https://jdk.java.net/25/)
  - An IDE: I really like [IntelliJ](https://www.jetbrains.com/idea/download/#section=mac) (Community edition is free)
  - [NodeJs 12.12.0](https://nodejs.org/en/) or higher
  - [Yarn](https://yarnpkg.com/)
