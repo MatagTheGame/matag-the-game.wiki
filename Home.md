@@ -18,7 +18,7 @@ For any questions or comments, please contact us:
 
 ## Architecture
 
-See [Architecture|https://github.com/MatagTheGame/matag-the-game/wiki/Architecture]
+See [Architecture](https://github.com/MatagTheGame/matag-the-game/wiki/Architecture)
 
 
 ## Contributing
