@@ -21,6 +21,11 @@ For any questions or comments, please contact us:
 See [Architecture](https://github.com/MatagTheGame/matag-the-game/wiki/Architecture)
 
 
+## Production environment
+
+This project is running on a server on my home.
+It is configured through https://github.com/antonioalonzi/server (sorry it's a private project, contact me in private to do any changes or look at it).
+
 ## Contributing
 
 Contributions are very very welcome.
